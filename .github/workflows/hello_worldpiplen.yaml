@@ -3,7 +3,7 @@ name: "my hello world pipeline "
 on: 
   push: 
     branches: 
-      -main
+      - main
 jobs:
    print_hello_job :
 
